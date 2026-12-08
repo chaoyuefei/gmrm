@@ -1,9 +1,6 @@
-# Anonymous Website
+# Generalized Mean Reflected Mass for Subspace-Aware Robot Motion and Impact Evaluation
 
-This repository includes the code and supplementary materials related to the paper submission.
-
-- The contents are anonymized for the purpose of double-anonymous submissions.
-- However, the code and results related to the paper are available on the website, and anyone can install and test it by following the provided instructions.
+The [project website](https://chaoyuefei.github.io/gmrm/) provides the supplementary document, experiment videos, and interactive hardware trials. The [code repository](https://github.com/chaoyuefei/gmrm-code) contains the simulation demo.
 
 ## Online hardware replay
 

@@ -7,7 +7,7 @@ cd "$(dirname "$0")"
 docker run --rm -it \
   -v "$PWD":/site -w /site \
   -v gmrm-bundle:/usr/local/bundle \
-  -e PAGES_REPO_NWO=anonymous/gmrm \
+  -e PAGES_REPO_NWO=chaoyuefei/gmrm \
   -p 4000:4000 -p 35729:35729 \
   ruby:3.2 \
   bash -c "bundle install && bundle exec jekyll serve --host 0.0.0.0 --livereload --force_polling"
